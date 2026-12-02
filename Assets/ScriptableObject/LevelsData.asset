@@ -29,6 +29,9 @@ MonoBehaviour:
     - enemyPrefab: {fileID: 4738039029144399704, guid: b788f4cb14d859542bcd14a39891792a, type: 3}
       spawnTime: 12
       laneIndex: 4
+    - enemyPrefab: {fileID: 2141731566919435025, guid: 9d89480a92867f74d99044b3fa2111b9, type: 3}
+      spawnTime: 19
+      laneIndex: 4
     cardLevels:
     - {fileID: 1573393847867445438, guid: 4535f6c0716b9414ebdb04f9568d1c3e, type: 3}
     - {fileID: 8226919559906657196, guid: 708da48bef8084543928dcd188ff01ed, type: 3}
@@ -136,4 +139,4 @@ MonoBehaviour:
     - {fileID: 5601134439056996901, guid: da4eb53f005aeae46914153d27dad7d9, type: 3}
     - {fileID: 401805377539939881, guid: b433dd4b0f7236745aaf2fd88c43838e, type: 3}
     skyboxMaterial: {fileID: 2100000, guid: de1d750fefeeac642bf9b11a3978ccf5, type: 2}
-  currentIndex: 3
+  currentIndex: 0
