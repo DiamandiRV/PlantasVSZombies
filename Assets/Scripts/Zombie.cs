@@ -7,12 +7,15 @@ public class Zombie : Character
     [SerializeField]
     private ZombieData zombieData;
     private DetectTarget detectTarget;
-    private Health currentTarget;
+    protected Health currentTarget;
     public event Action<Zombie> onDie;
     public event Action onWin;
     public event Action<Zombie> RegisterEnemy;
     private bool hasWon;
     private bool canAttack;
+    protected int currentLane;
+    public int CurrentLane { set { currentLane = value; } }
+    private bool isPlayMovingAction;
     protected void RegisterEnemyZombie(Zombie enemy)
     {
         RegisterEnemy?.Invoke(enemy);
@@ -24,6 +27,13 @@ public class Zombie : Character
         detectTarget = GetComponent<DetectTarget>();
         detectTarget.SetRange(zombieData.attackRange);
     }
+    protected IEnumerator PlayMovingAction(string animationName)
+    {
+        isPlayMovingAction = true;
+        characterAniamtor.Play(animationName, 0, 0f);
+        yield return characterAniamtor.WaitForCurrentAnimation();
+        isPlayMovingAction = false;
+    }
     public void Win()
     {
         characterAniamtor.Play("Dance");
@@ -34,6 +44,7 @@ public class Zombie : Character
     }
     public override void Die()
     {
+        StopAllCoroutines();
         ActiveTargetDetection(false);
         SoundManager.instance.Play(zombieData.deathSound);
         PoolManager.Instance.GetObject(zombieData.deathParticles, transform.position);
@@ -50,10 +61,11 @@ public class Zombie : Character
     public override void Initialize()
     {
         base.Initialize();
+        isPlayMovingAction = false;
         canAttack = true;
         ActiveTargetDetection(true);
     }
-    private void ActiveTargetDetection(bool IsActive)
+    protected void ActiveTargetDetection(bool IsActive)
     {
         detectTarget.SetActive(IsActive);
         if (IsActive)
@@ -105,7 +117,10 @@ public class Zombie : Character
     private void Move()
     {
         transform.Translate(Vector3.forward * zombieData.moveSpeed * Time.deltaTime);
-        characterAniamtor.Play("Walk");
+        if (!isPlayMovingAction)
+        {
+            characterAniamtor.Play("Walk");
+        }
     }
     private void OnTargetDetected(Health target)
     {

@@ -23,7 +23,7 @@ MonoBehaviour:
     - enemyPrefab: {fileID: 4738039029144399704, guid: b788f4cb14d859542bcd14a39891792a, type: 3}
       spawnTime: 9
       laneIndex: 2
-    - enemyPrefab: {fileID: 2581284164412609205, guid: c5819f5e84a930848b51ba22f069318a, type: 3}
+    - enemyPrefab: {fileID: 3651332329903423185, guid: 6cf0bc53c92641c42b6af781c78365ef, type: 3}
       spawnTime: 5
       laneIndex: 3
     - enemyPrefab: {fileID: 4738039029144399704, guid: b788f4cb14d859542bcd14a39891792a, type: 3}

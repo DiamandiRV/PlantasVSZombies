@@ -26,6 +26,7 @@ public class EnemiesManager : MonoBehaviour
         yield return new WaitForSeconds(enemy.spawnTime);
         Lane lane = laneManager.GetLane(enemy.laneIndex);
         Zombie zombie = PoolManager.Instance.GetObject(enemy.enemyPrefab,lane.LaneStart.position).GetComponent<Zombie>();
+        zombie.CurrentLane = enemy.laneIndex;
         RegisterEnemy(zombie);
         zombie.Initialize();
     }

@@ -29,6 +29,10 @@ public class Health : MonoBehaviour
     {
         healthSlider.value = CurrentHealth / maxHealth; 
     }
+    public void Die()
+    {
+        TakeDamage(CurrentHealth);
+    }
     public void TakeDamage(float damage)
     {
         CurrentHealth -= damage;
@@ -45,7 +49,7 @@ public class Health : MonoBehaviour
     {
         foreach (var lossHealthEvent in lossHealthEvents)
         {
-            if (!lossHealthEvent.hasTriggered && CurrentHealth / maxHealth <=lossHealthEvent.healthPercentage)
+            if (!lossHealthEvent.hasTriggered && CurrentHealth / maxHealth <=lossHealthEvent.healthPercentage && !IsDead)
             {
                 lossHealthEvent.hasTriggered = true;
                 lossHealthEvent.onHealthLost?.Invoke();
