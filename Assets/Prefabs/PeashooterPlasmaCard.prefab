@@ -92,23 +92,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlantCard
   priceText: {fileID: 1346388750748220964}
   plantPrefab: {fileID: 7085217013592072190, guid: 798658de2aeff044b9c91d3809153450, type: 3}
-  sunManager: {fileID: 0}
-  onPlantBought:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 0}
-        m_TargetAssemblyTypeName: PlantCreator, Assembly-CSharp
-        m_MethodName: SetObjectToPlace
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
-  plantCardType: 0
 --- !u!114 &6451618287806310098
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -192,7 +175,7 @@ RectTransform:
   m_GameObject: {fileID: 1175154826304568262}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalScale: {x: 0.76136, y: 0.76136, z: 0.76136}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 2196540983143901190}
@@ -231,7 +214,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: fcf9dfb5b30e3894387f9e0c16e337b1, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 7399b8accc4afca4fb574f4dd727d295, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -266,16 +249,16 @@ RectTransform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 6169467972235348449}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalScale: {x: 1.3134391, y: 1.3134391, z: 1.3134391}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 462276125458374342}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 2.8, y: -82.62}
+  m_AnchoredPosition: {x: 3.6775768, y: -108.51634}
   m_SizeDelta: {x: 66.5832, y: 50}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &5551621255832332703

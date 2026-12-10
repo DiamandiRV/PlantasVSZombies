@@ -12,7 +12,7 @@ public class Zombie : Character
     public event Action onWin;
     public event Action<Zombie> RegisterEnemy;
     private bool hasWon;
-    private bool canAttack;
+    protected bool canAttack;
     protected int currentLane;
     public int CurrentLane { set { currentLane = value; } }
     private bool isPlayMovingAction;

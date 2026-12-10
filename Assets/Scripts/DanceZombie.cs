@@ -12,6 +12,7 @@ public class DanceZombie : Zombie
     private float distanceToMove;
     public void ChangeLane()
     {
+        StopAllCoroutines();
         currentTarget = null;
         if (currentLane == 0)
         {
@@ -53,6 +54,7 @@ public class DanceZombie : Zombie
             transform.position = currentPosition;
             yield return null;
         }
+        canAttack = true;
         characterCollider.enabled = true;
         ActiveTargetDetection(true);
     }
